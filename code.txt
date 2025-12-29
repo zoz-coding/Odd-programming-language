@@ -1,0 +1,19 @@
+// my pseudo code to make my Odd interpreter //
+
+input_file = input(argv[1])
+
+iterate_on(input_file) {
+	if(character = '"') {
+		continue;
+
+		// Check if we have "" and a string between them like "Hello World!";
+		if(character = anyAsciiCodeCharacter // string // and character = '"' and character = ';') {
+			print string;
+		if(character = '\n') {
+			print string, "\n";
+		}
+		} else if(character = anyAsciiCodeCharacter // string // and character = '"' and character != ';') {
+			print "You messed the semi colon ';' in the line : ", line_number;
+		}
+	}
+}
