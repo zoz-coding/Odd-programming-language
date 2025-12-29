@@ -1,19 +1,16 @@
-// my pseudo code to make my Odd interpreter //
+// my pseudo code to create my programming language Odd interpreter //
 
-input_file = input(argv[1])
+function input_file(FILE odd_file) {
+	odd_file = input(argv[1]);
+}
 
-iterate_on(input_file) {
-	if(character = '"') {
-		continue;
+function execute(FILE odd_file) {}
 
-		// Check if we have "" and a string between them like "Hello World!";
-		if(character = anyAsciiCodeCharacter // string // and character = '"' and character = ';') {
-			print string;
-		if(character = '\n') {
-			print string, "\n";
-		}
-		} else if(character = anyAsciiCodeCharacter // string // and character = '"' and character != ';') {
-			print "You messed the semi colon ';' in the line : ", line_number;
-		}
+function check_file_extension(FILE odd_file) {
+	if(odd_file.extension() = ".odd") {
+		execute(odd_file);
+	} else {
+		print "The file extension is wrong";
+		print "Correct one is : <filename>.odd";
 	}
 }
